@@ -1,0 +1,14 @@
+FINAGENT DEMO - PAYMENT HOLD POLICY
+
+Transactions may be placed on hold when identity
+verification or risk assessment is incomplete.
+
+Standard verification holds are reviewed within
+3 business days. Funds are released after successful
+verification and approval.
+
+Customers can submit requested verification documents
+through their account portal.
+
+High-risk transactions require additional manual review.
+No release date is guaranteed before approval.

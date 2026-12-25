@@ -1,0 +1,29 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Generated database and retrieval index
+*.db
+*.sqlite
+*.sqlite3
+vector_store/
+
+# Logs and temporary benchmark outputs
+*.log
+results/benchmark_smoke/
+results/comparison_smoke/
+results/benchmark_v1_backup/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store

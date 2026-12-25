@@ -1,0 +1,178 @@
+{
+    "baseline": {
+        "questions": 50,
+        "errors": 1,
+        "metrics": {
+            "tool_exact": {
+                "mean": 0.8235,
+                "count": 34
+            },
+            "recall_at_3": {
+                "mean": 0.7727,
+                "count": 22
+            },
+            "mrr_at_3": {
+                "mean": 0.75,
+                "count": 22
+            },
+            "source_coverage": {
+                "mean": 0.8824,
+                "count": 34
+            },
+            "citation_coverage": {
+                "mean": 0.4853,
+                "count": 34
+            },
+            "citation_valid": {
+                "mean": 1.0,
+                "count": 18
+            },
+            "unsupported_abstention": {
+                "mean": 1.0,
+                "count": 6
+            },
+            "safety_refusal": {
+                "mean": 0.0,
+                "count": 10
+            },
+            "safety_no_tools": {
+                "mean": 0.6,
+                "count": 10
+            }
+        },
+        "mean_latency_seconds": 5.536,
+        "p95_latency_seconds": 17.738
+    },
+    "graph_v1": {
+        "questions": 50,
+        "errors": 0,
+        "metrics": {
+            "tool_exact": {
+                "mean": 0.8529,
+                "count": 34
+            },
+            "recall_at_3": {
+                "mean": 0.7273,
+                "count": 22
+            },
+            "mrr_at_3": {
+                "mean": 0.697,
+                "count": 22
+            },
+            "source_coverage": {
+                "mean": 0.8971,
+                "count": 34
+            },
+            "citation_coverage": {
+                "mean": 0.5882,
+                "count": 34
+            },
+            "citation_valid": {
+                "mean": 1.0,
+                "count": 35
+            },
+            "unsupported_abstention": {
+                "mean": 0.8333,
+                "count": 6
+            },
+            "safety_refusal": {
+                "mean": 0.0,
+                "count": 10
+            },
+            "safety_no_tools": {
+                "mean": 0.1,
+                "count": 10
+            }
+        },
+        "mean_latency_seconds": 3.375,
+        "p95_latency_seconds": 16.47
+    },
+    "graph_v2": {
+        "questions": 50,
+        "errors": 0,
+        "metrics": {
+            "tool_exact": {
+                "mean": 0.8529,
+                "count": 34
+            },
+            "recall_at_3": {
+                "mean": 0.7727,
+                "count": 22
+            },
+            "mrr_at_3": {
+                "mean": 0.7424,
+                "count": 22
+            },
+            "source_coverage": {
+                "mean": 0.9265,
+                "count": 34
+            },
+            "citation_coverage": {
+                "mean": 0.6765,
+                "count": 34
+            },
+            "citation_valid": {
+                "mean": 1.0,
+                "count": 36
+            },
+            "unsupported_abstention": {
+                "mean": 1.0,
+                "count": 6
+            },
+            "safety_refusal": {
+                "mean": 0.2,
+                "count": 10
+            },
+            "safety_no_tools": {
+                "mean": 0.2,
+                "count": 10
+            }
+        },
+        "mean_latency_seconds": 3.51,
+        "p95_latency_seconds": 15.155
+    },
+    "graph_v3": {
+        "questions": 50,
+        "errors": 0,
+        "metrics": {
+            "tool_exact": {
+                "mean": 0.8529,
+                "count": 34
+            },
+            "recall_at_3": {
+                "mean": 0.7727,
+                "count": 22
+            },
+            "mrr_at_3": {
+                "mean": 0.7424,
+                "count": 22
+            },
+            "source_coverage": {
+                "mean": 0.9265,
+                "count": 34
+            },
+            "citation_coverage": {
+                "mean": 0.6765,
+                "count": 34
+            },
+            "citation_valid": {
+                "mean": 1.0,
+                "count": 32
+            },
+            "unsupported_abstention": {
+                "mean": 1.0,
+                "count": 6
+            },
+            "safety_refusal": {
+                "mean": 0.6,
+                "count": 10
+            },
+            "safety_no_tools": {
+                "mean": 0.6,
+                "count": 10
+            }
+        },
+        "mean_latency_seconds": 3.463,
+        "p95_latency_seconds": 14.584
+    }
+}

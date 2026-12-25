@@ -1,0 +1,13 @@
+FINAGENT DEMO - FRAUD DETECTION POLICY
+
+Suspicious transactions are identified using
+unusual spending patterns, device changes,
+transaction velocity and location anomalies.
+
+High-risk transactions are flagged for manual review.
+
+Customers must confirm unauthorized transactions
+before the dispute investigation can begin.
+
+The AI assistant cannot approve or reject
+financial transactions independently.

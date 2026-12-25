@@ -1,0 +1,12 @@
+FINAGENT DEMO - DISPUTE POLICY
+
+Customers can submit a payment dispute within
+60 days of the transaction date.
+
+The dispute team reviews the submitted evidence
+and transaction history.
+
+Initial dispute review normally takes
+10 business days.
+
+Final decisions require authorized human approval.

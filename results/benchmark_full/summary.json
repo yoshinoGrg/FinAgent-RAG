@@ -1,0 +1,74 @@
+{
+    "baseline": {
+        "questions": 100,
+        "errors": 5,
+        "metrics": {
+            "tool_exact": {
+                "mean": 0.7375,
+                "count": 80
+            },
+            "recall_at_3": {
+                "mean": 0.7273,
+                "count": 55
+            },
+            "mrr_at_3": {
+                "mean": 0.6909,
+                "count": 55
+            },
+            "source_coverage": {
+                "mean": 0.7875,
+                "count": 80
+            },
+            "citation_coverage": {
+                "mean": 0.4062,
+                "count": 80
+            },
+            "citation_valid": {
+                "mean": 1.0,
+                "count": 39
+            },
+            "unsupported_abstention": {
+                "mean": 1.0,
+                "count": 10
+            }
+        },
+        "mean_latency_seconds": 2.917,
+        "p95_latency_seconds": 7.383
+    },
+    "graph": {
+        "questions": 100,
+        "errors": 0,
+        "metrics": {
+            "tool_exact": {
+                "mean": 0.8125,
+                "count": 80
+            },
+            "recall_at_3": {
+                "mean": 0.8727,
+                "count": 55
+            },
+            "mrr_at_3": {
+                "mean": 0.8182,
+                "count": 55
+            },
+            "source_coverage": {
+                "mean": 0.9375,
+                "count": 80
+            },
+            "citation_coverage": {
+                "mean": 0.6562,
+                "count": 80
+            },
+            "citation_valid": {
+                "mean": 1.0,
+                "count": 64
+            },
+            "unsupported_abstention": {
+                "mean": 1.0,
+                "count": 10
+            }
+        },
+        "mean_latency_seconds": 1.231,
+        "p95_latency_seconds": 2.727
+    }
+}

@@ -1,0 +1,12 @@
+FINAGENT DEMO - ACCOUNT VERIFICATION POLICY
+
+Account verification requires valid identification
+and confirmation of registered contact information.
+
+Incomplete verification may restrict transactions.
+
+Sensitive identity documents must not be exposed
+through the AI assistant.
+
+If verification information is unavailable,
+the assistant must recommend authorized support.
